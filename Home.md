@@ -1,1 +1,3 @@
-Welcome to the agiledenver.github.io wiki!
+Welcome to the Agile Denver wiki!
+
+

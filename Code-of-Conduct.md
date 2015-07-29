@@ -40,8 +40,10 @@ The role of administrators:
 * They have rights in the system tied to the admin role.
 
 Primary Owner:
-Chuck Durfee (current Secretary of the Board)
+* Chuck Durfee (current Secretary of the Board)
+
 Owners:
-Erin Brierwaltes
+* Erin Brierwaltes
+
 Admins:
-none yet
+* none yet
